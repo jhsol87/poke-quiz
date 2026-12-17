@@ -127,12 +127,12 @@ mkm('바람숲','#6fae5a',[
 '####5###################',
 '####p###################',
 '####p###eeeeeeeeeee#####',
-'##ggpgg#eggggggggge#ggg#',
-'##ggpgg#eggggggggge#ggg#',
-'##gmpgg#eggggggggge#gpp2',
-'##ggpmg#ccccrrccccc#gpg#',
-'####p###ccccrrccccc#gpg#',
-'####p###....p.m.RR.#gpg#',
+'#gggpgggegggggggggegggg#',
+'#gggpgggegggggggggegggg#',
+'#ggmpgggegggggggggeggpp2',
+'#gggpmggccccrrcccccggp##',
+'####p###ccccrrcccccggp##',
+'####p###....p.m.RR.ggp##',
 '####p###.m..p......##p##',
 '0ppppppppppppppppppppp##',
 '###ggggg##p###gggggg####',
@@ -161,9 +161,9 @@ mkm('꽃의 초원','#b0e878',[
 '#.ffff##cccrrrccc.ffff.#',
 '#.......cccrrrccc......#',
 '#.ggggg.R...p...Rggggg.#',
-'#.ggggg...ggpg...ggggg.#',
-'#.ggggg...ggpg...ggg##.#',
-'#...........p..........#',
+'#.ggggg.ggggpggg.ggggg.#',
+'#.ggggg.ggggpggg.ggg##.#',
+'#.......ggggpggg.......#',
 '4pppppppppppppppppppppp0',
 '#.ffffff......ffffffff.#',
 '#.ffffff......ffffffff.#',
@@ -174,11 +174,11 @@ mkm('모래 사막','#ecc878',[
 'R..eeeeeee.Cpeeeeeeeee.R',
 'R..euuuuue.Cpccccccccc.R',
 'R..euuuuue..pRR........R',
-'R..ccrrrccddpd.........R',
-'R..ccrrrccddpd.ddddd...R',
-'R..R..p..Rddpd.dddddC..R',
-'R.ddd.p.....p..dddddCC.R',
-'R.ddd.p.....p..........R',
+'R..ccrrrccddpdd........R',
+'R..ccrrrccddpddddddd...R',
+'R..R..p..RddpdddddddC..R',
+'R.ddd.p...ddpdddddddCC.R',
+'R.ddd.p...ddp..........R',
 'Rpppppppppppppppppppppp3',
 'R..........dddddd......R',
 'R.C........dddddd......R',
@@ -192,8 +192,8 @@ mkm('눈꽃 설원','#f0f4fa',[
 '#.cccrrccc...#Riiiiiiip8',
 '#.cccrrccc...#iiiiiiii##',
 '#....pppppppp#iiiiiiRi##',
-'#..nnpn.nnn.p#iiRiiiii##',
-'#..nnpn.....pppiiiiiii##',
+'#....p......p#iiRiiiii##',
+'#....p......pppiiiiiii##',
 '#..pppppppppp#iiiiiiiR##',
 '#..nnnnnn...p###########',
 '#..nnnnnn...p###########',
@@ -218,11 +218,11 @@ mkm('신비한 늪지','#7aa860',[
 '#eeeeee...M.......eeee.#',
 '#euuuue...Mggg....cccc.#',
 '#ccrrcc...MgggWWWWWW...#',
-'#..MMMMMMMMgggWWWWWW...#',
-'#.WWWWWR..M..YWWWWWW...#',
-'#.WWWWMMMMMMMMMMMMMggg.#',
+'#..MMMMMMMMgggWWWWWgggg#',
+'#.WWWWWR..M..YWWWWWgggg#',
+'#.WWWWMMMMMMMMMMMMMgggg#',
 '#.WWWWW....M......MMMMM@',
-'#.YYYYY....M.......ggg.#',
+'#.YYYYY....M...........#',
 '#gg........MY..WWWWW...#',
 '#gg.WWWWW..MY..WWWWW...#',
 '#gg.WWWWWY.M...WWWWW...#',
@@ -299,9 +299,10 @@ const T1='gp gp gp f f fy w w w b b by bp bp bp ny ny ny n n ny ny p p e e d d p
 const EV1=new Set([2,3,5,6,8,9,11,12,14,15,17,18,20,22,24,26,28,30,31,33,34,36,38,40,42,44,45,47,49,51,53,55,57,59,61,62,64,65,67,68,70,71,73,75,76,78,80,82,85,87,89,91,93,94,97,99,101,103,105,110,112,117,119,121,130,134,135,136,139,141,148,149]),LG1=new Set([144,145,146,150,151]);
 const M=[];G1.forEach((n,i)=>M.push({num:i+1,n,t:T1[i],g:LG1.has(i+1)?2:EV1.has(i+1)?1:0}));
 ('152 치코리타 g;153 베이리프+ g;154 메가니움+ g;155 브케인 f;156 마그케인+ f;157 블레이범+ f;158 리아코 w;159 엘리게이+ w;160 장크로다일+ w;252 나무지기 g;253 나무돌이+ g;254 나무킹+ g;255 아차모 f;256 영치코+ fc;257 번치코+ fc;258 물짱이 w;259 늪짱이+ wd;260 대짱이+ wd;387 모부기 g;388 수풀부기+ g;389 토대부기+ gd;390 불꽃숭이 f;391 파이숭이+ fc;392 초염몽+ fc;393 팽도리 w;394 팽태자+ w;395 엠페르트+ wl;495 주리비얀 g;496 샤비+ g;497 샤로다+ g;498 뚜꾸리 f;499 차오꿀+ f;500 염무왕+ fc;501 수댕이 w;502 쌍검자비+ w;503 대검귀+ w;650 도치마론 g;651 도치보구+ g;652 브리가론+ gc;653 푸호꼬 f;654 테르나+ f;655 마폭시+ fs;656 개구마르 w;657 개굴반장+ w;658 개굴닌자+ wk;722 나몰빼미 gy;723 빼미스로우+ gy;724 모크나이퍼+ gh;725 냐오불 f;726 냐오히트+ f;727 어흥염+ fk;728 누리공 w;729 키아무+ w;730 누리레느+ wz;810 흥나숭 g;811 채키몽+ g;812 고릴타+ g;813 염버니 f;814 래비풋+ f;815 에이스번+ f;816 울머기 w;817 누겔레온+ w;818 인텔리레온+ w;906 나오하 g;907 나로테+ g;908 마스카나+ gk;909 뜨아거 f;910 악뜨거+ f;911 라우드본+ fh;912 꾸왁스 w;913 아꾸왁+ w;914 웨이니발+ wc;'+
-'243 라이코* e;244 앤테이* f;245 스이쿤* w;249 루기아* sy;250 칠색조* fy;251 세레비* sg;377 레지락* r;378 레지아이스* i;379 레지스틸* l;380 라티아스* as;381 라티오스* as;382 가이오가* w;383 그란돈* d;384 레쿠쟈* ay;385 지라치* ls;386 테오키스* s;480 유크시* s;481 엠라이트* s;482 아그놈* s;483 디아루가* la;484 펄기아* wa;485 히드런* fl;486 레지기가스* n;487 기라티나* ha;488 크레세리아* s;489 피오네* w;490 마나피* w;491 다크라이* k;492 쉐이미* g;493 아르세우스* n;638 코바르온* lc;639 테라키온* rc;640 비리디온* gc;641 토네로스* y;642 볼트로스* ey;643 레시라무* af;644 제크로무* ae;645 랜드로스* dy;646 큐레무* ia;647 케르디오* wc;648 메로엣타* ns;649 게노세크트* bl;716 제르네아스* z;717 이벨타르* ky;718 지가르데* ad;719 디안시* rz;720 후파* sh;721 볼케니온* fw;785 카푸꼬꼬꼬* ez;786 카푸나비나* sz;787 카푸브루루* gz;788 카푸느지느* wz;789 코스모그* s;790 코스모움* s;791 솔가레오* sl;792 루나아라* sh;800 네크로즈마* s;801 마기아나* lz;802 마샤도* ch;807 제라오라* e;888 자시안* z;889 자마젠타* c;890 무한다이노* pa;1007 코라이돈* ca;1008 미라이돈* ea;282 가디안+ sz;197 블래키+ k;445 한카리아스+ ad;448 루카리오+ cl;700 님피아+ z;778 따라큐 hz').split(';').forEach(s=>{const[a,b,c]=s.split(' '),e=b.slice(-1);M.push({num:+a,n:b.replace(/[+*]/,''),t:c,g:e=='*'?2:e=='+'?1:0})});
+'243 라이코* e;244 앤테이* f;245 스이쿤* w;249 루기아* sy;250 칠색조* fy;251 세레비* sg;377 레지락* r;378 레지아이스* i;379 레지스틸* l;380 라티아스* as;381 라티오스* as;382 가이오가* w;383 그란돈* d;384 레쿠쟈* ay;385 지라치* ls;386 테오키스* s;480 유크시* s;481 엠라이트* s;482 아그놈* s;483 디아루가* la;484 펄기아* wa;485 히드런* fl;486 레지기가스* n;487 기라티나* ha;488 크레세리아* s;489 피오네* w;490 마나피* w;491 다크라이* k;492 쉐이미* g;493 아르세우스* n;638 코바르온* lc;639 테라키온* rc;640 비리디온* gc;641 토네로스* y;642 볼트로스* ey;643 레시라무* af;644 제크로무* ae;645 랜드로스* dy;646 큐레무* ia;647 케르디오* wc;648 메로엣타* ns;649 게노세크트* bl;716 제르네아스* z;717 이벨타르* ky;718 지가르데* ad;719 디안시* rz;720 후파* sh;721 볼케니온* fw;785 카푸꼬꼬꼬* ez;786 카푸나비나* sz;787 카푸브루루* gz;788 카푸느지느* wz;789 코스모그* s;790 코스모움* s;791 솔가레오* sl;792 루나아라* sh;800 네크로즈마* s;801 마기아나* lz;802 마샤도* ch;807 제라오라* e;888 자시안* z;889 자마젠타* c;890 무한다이노* pa;1007 코라이돈* ca;1008 미라이돈* ea;282 가디안+ sz;197 블래키+ k;445 한카리아스+ ad;448 루카리오+ cl;700 님피아+ z;778 따라큐 hz;161 꼬리선 n;162 다꼬리+ n;163 부우부 ny;164 야부엉+ ny;165 레디바 by;166 레디안+ by;167 페이검 bp;168 아리아도스+ bp;169 크로뱃+ py;170 초라기 we;171 랜턴+ we;172 피츄 e;173 삐 z;174 푸푸린 nz;175 토게피 z;176 토게틱+ zy;177 네이티 sy;178 네이티오+ sy;179 메리프 e;180 보송송+ e;181 전룡+ e;182 아르코+ g;183 마릴 wz;184 마릴리+ wz;185 꼬지모 r;186 왕구리+ w;187 통통코 gy;188 두코+ gy;189 솜솜코+ gy;190 에이팜 n;191 해너츠 g;192 해루미+ g;193 왕자리 by;194 우파 wd;195 누오+ wd;196 에브이+ s;198 니로우 ky;199 야도킹+ ws;200 무우마 h;201 안농 s;202 마휘핑 s;203 키링키 ns;204 피콘 b;205 쏘콘+ bl;206 노고치 n;207 글라이거 dy;208 강철톤+ ld;209 블루 z;210 그랑블루+ z;211 침바루 wp;212 핫삼+ bl;213 단단지 br;214 헤라크로스 bc;215 포푸니 ki;216 깜지곰 n;217 링곰+ n;218 마그마그 f;219 마그카르고+ fr;220 꾸꾸리 id;221 메꾸리+ id;222 코산호 wr;223 총어 w;224 대포무노+ w;225 딜리버드 iy;226 만타인 wy;227 무장조 ly;228 델빌 kf;229 헬가+ kf;230 킹드라+ wa;231 코코리 d;232 코리갑+ d;233 폴리곤2+ n;234 노라키 n;235 루브도 n;236 배루키 c;237 카포에라+ c;238 뽀뽀라 is;239 에레키드 e;240 마그비 f;241 밀탱크 n;242 해피너스+ n;246 애버라스 rd;247 데기라스+ rd;248 마기라스+ rk;261 포챠나 k;262 그라에나+ k;263 지그제구리 n;264 직구리+ n;265 개무소 b;266 실쿤+ b;267 뷰티플라이+ by;268 카스쿤+ b;269 독케일+ bp;270 연꽃몬 wg;271 로토스+ wg;272 로파파+ wg;273 도토링 g;274 잎새코+ gk;275 다탐곰+ gk;276 테일로 ny;277 스왈로+ ny;278 갈모매 wy;279 패리퍼+ wy;280 랄토스 sz;281 킬리아+ sz;283 비구술 bw;284 비나방+ by;285 버섯꼬 g;286 버섯모+ gc;287 게을로 n;288 발바로+ n;289 게을킹+ n;290 토중몬 bd;291 아이스크+ by;292 껍질몬+ bh;293 소곤룡 n;294 노공룡+ n;295 폭음룡+ n;296 마크탕 c;297 하리뭉+ c;298 루리리 nz;299 코코파스 r;300 에나비 n;301 델케티+ n;302 깜까미 kh;303 입치트 lz;304 가보리 lr;305 갱도라+ lr;306 보스로라+ lr;307 요가랑 cs;308 요가램+ cs;309 썬더라이 e;310 썬더볼트+ e;311 플러시 e;312 마이농 e;313 볼비트 b;314 네오비트 b;315 로젤리아 gp;316 꼴깍몬 p;317 꿀꺽몬+ p;318 샤프니아 wk;319 샤크니아+ wk;320 고래왕자 w;321 고래왕+ w;322 둔타 df;323 폭타+ fd;324 코터스 f;325 피그점프 s;326 피그킹+ s;327 얼루기 n;328 톱치 d;329 비브라바+ da;330 플라이곤+ da;331 선인왕 g;332 밤선인+ gk;333 파비코 ny;334 파비코리+ ay;335 쟝고 n;336 세비퍼 p;337 루나톤 rs;338 솔록 rs;339 미꾸리 wd;340 메깅+ wd;341 가재군 w;342 가재장군+ wk;343 오뚝군 ds;344 점토도리+ ds;345 릴링 rg;346 릴리요+ rg;347 아노딥스 rb;348 아말도+ rb;349 빈티나 w;350 밀로틱+ w;351 캐스퐁 n;352 켈리몬 n;353 어둠대신 h;354 다크펫+ h;355 해골몽 h;356 미라몽+ h;357 트로피우스 gy;358 치렁 s;359 앱솔 k;360 마자 s;361 눈꼬마 i;362 얼음귀신+ i;363 대굴레오 iw;364 씨레오+ iw;365 씨카이저+ iw;366 진주몽 w;367 헌테일+ w;368 분홍장이+ w;369 시라칸 wr;370 사랑동이 w;371 아공이 a;372 쉘곤+ a;373 보만다+ ay;374 메탕 ls;375 메탕구+ ls;376 메타그로스+ ls').split(';').forEach(s=>{const[a,b,c]=s.split(' '),e=b.slice(-1);M.push({num:+a,n:b.replace(/[+*]/,''),t:c,g:e=='*'?2:e=='+'?1:0})});
 M.forEach((m,i)=>m.id=i);
-const AFF=[['n','e','b','y'],['g','b','p'],['w','i','r','d'],['z','g','b'],['d','r','f'],['i','w','s'],['f','r'],['p','w'],['r','l','s']];
+const AFF=[['n','e','b','y'],['g','b','p'],['w','i','r','d'],['z','g','b'],['d','r','f'],['i','s'],['f','r'],['p','w'],['r','l','s']];
+const AFX={5:['w']};
 const LEG=M.filter(x=>x.g==2).map(x=>x.id),NEED=[2,3,4];
 // ---- quiz ----
 const num=a=>{const s=new Set([String(a)]);let k=0;while(s.size<4&&k++<300)s.add(String(Math.max(0,a+rnd(9)-4)));return sh([...s])};
@@ -506,7 +507,7 @@ for(let j=0;j<16;j++)for(let i=0;i<16;i++){if(gr[j][i])x2.fillStyle=`rgb(${gr[j]
 OV[kk]=cv2;return cv2}catch(e){OV[kk]=false;return null}}
 const WP={'#d8b078':['#f0e4c8','#e0cfa8'],'#a8b8d8':['#dce4f4','#c4d0e8'],'#e8c8d8':['#f8e8f0','#f0d0e0']};Object.assign(DK,{'#a8b8d8':'#94a4c8','#e8c8d8':'#d8b0c4'});
 TR[10]=Object.assign({},TR[9],{t:84,r:57});TR[11]=Object.assign({},TR[9],{t:112,r:64,lw:'p25',lv:.13});
-const TY={n:'노말',f:'불꽃',w:'물',g:'풀',e:'전기',i:'얼음',c:'격투',p:'독',d:'땀',y:'비행',s:'에스퍼',b:'벌레',r:'바위',h:'고스트',a:'드래곤',k:'악',l:'강철',z:'페어리'};
+const TY={n:'노말',f:'불꽃',w:'물',g:'풀',e:'전기',i:'얼음',c:'격투',p:'독',d:'땅',y:'비행',s:'에스퍼',b:'벌레',r:'바위',h:'고스트',a:'드래곤',k:'악',l:'강철',z:'페어리'};
 let DQ=[],DNm='';const dlOn=()=>{const d=$('dl');return d&&d.style.display=='block'};
 function dlg(name,lines){DNm=name;DQ=[].concat(lines);ui=true;let d=$('dl');if(!d){d=document.createElement('div');d.id='dl';d.onclick=dlNext;document.body.appendChild(d)}const r=crect();d.style.cssText=`display:block;left:${r.l}px;bottom:${innerHeight-r.t-r.h*gsc}px;width:${r.w}px;transform:scale(${gsc});transform-origin:0 100%`;dlShow()}
 function dlShow(){const t=DQ.shift();if(t===undefined){dlClose();return}$('dl').innerHTML=(DNm?'<b>'+DNm+'</b><br>':'')+t+'<span class="dn">▼</span>'}
@@ -569,7 +570,7 @@ panel(`<div class="ph"><b>지도</b><span>지역을 누르면 나오는 포켓�
 pi.querySelector('svg').onclick=e=>{const g=e.target.closest('[data-r]');if(g)regionView(+g.dataset.r)};const pf=pi.querySelector('.pf2');if(pf){pf.insertAdjacentHTML('afterbegin','<button id="gh">마을로 이동</button>');$('gh').onclick=goHome}}
 let dsel=0;
 function dex(){const c=Object.values(P.dex).filter(d=>d.c).length,s=Object.keys(P.dex).length,sc=Object.values(P.dex).filter(d=>d.sh).length;
-const rows=M.map((m,i)=>{const d=P.dex[m.id];return`<div class="dr${i==dsel?' on':''}" data-i="${i}"><small>${String(m.num).padStart(3,'0')}</small><span class="dn">${d?m.n:'???'}</span><span class="dk">${d&&d.sh?'<span class="shb">★</span>':''}${d&&d.c?'●':d?'○':''}</span></div>`}).join('');
+const rows=M.map((m,i)=>i).sort((a,b)=>M[a].num-M[b].num).map(i=>{const m=M[i],d=P.dex[m.id];return`<div class="dr${i==dsel?' on':''}" data-i="${i}"><small>${String(m.num).padStart(3,'0')}</small><span class="dn">${d?m.n:'???'}</span><span class="dk">${d&&d.sh?'<span class="shb">★</span>':''}${d&&d.c?'●':d?'○':''}</span></div>`}).join('');
 panel(`<div class="ph"><b>${P.name}의 도감</b><span>만남 ${s} · 잡음 ${c} / ${M.length} · 이로치 ${sc}</span></div><div class="dx"><div class="dl" id="dl2">${rows}</div><div class="dd" id="dd"></div></div><div class="pf2"><button id="cl">닫기</button></div>`,1);
 $('dl2').onclick=e=>{const r=e.target.closest('.dr');if(r)dsel2(+r.dataset.i)};dsel2(dsel,1)}
 function buddy(){const cs=[];M.forEach(m=>{const d=P.dex[m.id];if(d&&d.c){cs.push([m,0]);if(d.sh)cs.push([m,1])}});const r=crect(),cols=Math.max(3,Math.floor((r.w-12)/80)),rows=Math.max(2,Math.floor((r.h-110)/70)),per=cols*rows,np=Math.max(1,Math.ceil(cs.length/per));bpg=Math.min(bpg,np-1);
@@ -623,9 +624,10 @@ let RSC=null;
 function rosters(){if(RSC)return RSC;const wild=M.filter(x=>x.g<2),aff=r=>AFF[r]||[],cand=m=>RG.filter(r=>aff(r).some(c=>m.t.includes(c))),home={},ld={};RG.forEach(r=>{home[r]=new Set();ld[r]=0});
 [...wild].sort((a,b)=>cand(a).length-cand(b).length||a.num-b.num).forEach(m=>{let cs=cand(m);if(!cs.length)cs=[0];const pm=cs.filter(r=>aff(r).includes(m.t[0])),pool=(pm.length?pm:cs).slice().sort((a,b)=>ld[a]-ld[b]||a-b),r=pool[0];home[r].add(m.id);ld[r]++});
 const pr=(m,r)=>(aff(r).includes(m.t[0])?0:1)*1e6+m.g*1e4+m.num;RSC={};
-RG.forEach(r=>{let ids=[...home[r]].map(i=>M[i]);if(ids.length<14){const ex=wild.filter(m=>!home[r].has(m.id)&&aff(r).some(c=>m.t.includes(c))).sort((a,b)=>pr(a,r)-pr(b,r));for(const m of ex){if(ids.length>=14)break;ids.push(m)}}ids.sort((a,b)=>pr(a,r)-pr(b,r));RSC[r]=ids.map((m,i)=>({m,w:i<3?5:i<6?4:i<10?3:i<16?2:1}))});return RSC}
-function rpick(mi){const R=rosters()[mi]||rosters()[0];let t=R.reduce((a,o)=>a+o.w,0),r=Math.random()*t;for(const o of R){r-=o.w;if(r<=0)return o.m.id}return R[0].m.id}
-function spawn(mi){const R=rosters()[mi]||[],tw=R.reduce((a,o)=>a+o.w,0),leg=M.filter(x=>x.g==2).map(x=>[x,lw(x,mi)]),tl=leg.reduce((a,b)=>a+b[1],0);
+RG.forEach(r=>{let ids=[...home[r]].map(i=>M[i]);if(ids.length<28){const ex=wild.filter(m=>!home[r].has(m.id)&&aff(r).concat(AFX[r]||[]).some(c=>m.t.includes(c))).sort((a,b)=>pr(a,r)-pr(b,r));for(const m of ex){if(ids.length>=28)break;ids.push(m)}}ids.sort((a,b)=>pr(a,r)-pr(b,r));RSC[r]=ids.map(m=>({m,w:1}))});return RSC}
+const RECENT=[];
+function rpick(mi){const R=rosters()[mi]||rosters()[0],ok=R.filter(o=>!RECENT.includes(o.m.id)),A=ok.length>3?ok:R;let t=A.reduce((a,o)=>a+o.w,0),r=Math.random()*t,id=A[A.length-1].m.id;for(const o of A){r-=o.w;if(r<=0){id=o.m.id;break}}RECENT.push(id);if(RECENT.length>4)RECENT.shift();return id}
+function spawn(mi){const R=rosters()[mi]||[],tw=R.reduce((a,o)=>a+o.w,0),un=LEG.filter(i=>!(P&&P.dex[i]&&P.dex[i].c)),leg=(un.length?un:LEG).map(i=>[M[i],lw(M[i],mi)]),tl=leg.reduce((a,b)=>a+b[1],0);
 return R.map(o=>({m:o.m,p:(1-SPS)*o.w/tw*100})).concat(leg.map(([x,w])=>({m:Object.assign({},x,{n:x.n+' (전설)'}),p:SPS*w/tl*100})).filter(o=>o.p>=.3)).sort((a,b)=>b.p-a.p||a.m.num-b.m.num)}
 const okT=(mi,x,y)=>{const t=((MP[mi]||{g:[]}).g[y]||[])[x];return !!t&&!BL.includes(t)&&!'NboAvKJ'.includes(t)&&!isEx(t)&&t!='D'&&t!='E'&&t!='Q'};
 function reachSet(mi){const g=MP[mi].g,seen=new Set(),q=[];for(let y=0;y<H;y++)for(let x=0;x<W;x++)if(isEx(g[y][x])||g[y][x]=='E')for(const[a,b]of[[1,0],[-1,0],[0,1],[0,-1]]){const X=x+a,Y=y+b;if(okT(mi,X,Y)&&!seen.has(X+','+Y)){seen.add(X+','+Y);q.push([X,Y])}}
